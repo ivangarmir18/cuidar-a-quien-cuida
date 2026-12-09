@@ -134,7 +134,7 @@ svg {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 8px 16px;
 }
 
@@ -1033,15 +1033,9 @@ footer {
   border-top: 2px solid var(--borde);
 }
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 1.75rem;
-  align-items: start;
-}
-
 .footer-meta p {
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.45rem;
+  max-width: none;
 }
 
 footer details {
