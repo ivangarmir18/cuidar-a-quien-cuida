@@ -20,6 +20,7 @@
       navOverload: "No estás solo/a",
       navTips: "Pautas",
       navSelfcare: "Cuidarte",
+      navEval: "Valoración",
       navHelp: "Dónde pedir ayuda",
 
       heroEyebrow: "Campaña de crianza positiva · València 2026–2027",
@@ -157,7 +158,47 @@
       footerSources: "Fuentes y referencias bibliográficas (APA 7.ª ed.)",
       toastCopied: "Copiado al portapapeles",
       easyReadBanner: "Modo Lectura fácil activado: textos simplificados, una sola columna y menos elementos visuales.",
-      easyReadExit: "Salir de Lectura fácil"
+      easyReadExit: "Salir de Lectura fácil",
+
+      s5Eyebrow: "05 · Tu opinión nos ayuda",
+      s5Title: "Cuestionario de valoración · Campaña «Cuidar a quien cuida»",
+      s5Intro: "¡Hola! Esta web forma parte de un proyecto piloto académico de la asignatura Trabajo Social con Menores (Universitat de València). Tu opinión anónima nos ayuda a evaluar si estos materiales son claros, útiles y accesibles para madres, padres y personas cuidadoras. No te llevará más de 2 minutos.",
+      s5Disclaimer: "Nota: Este formulario tiene fines exclusivamente académicos y de evaluación; si necesitas apoyo profesional inmediato, consulta los recursos oficiales incluidos en la guía.",
+      evalBlockA: "Bloque A · Perfil básico",
+      evalBlockB: "Bloque B · Valoración de la campaña",
+      evalBlockC: "Bloque C · Mejora (opcional)",
+      evalScaleHint: "Escala del 1 al 5, donde 1 es Nada y 5 es Mucho.",
+      scaleLow: "1 · Nada",
+      scaleHigh: "5 · Mucho",
+      q1Label: "1. ¿Cuál es tu relación con la crianza?",
+      q1Opt1: "Madre / Padre / Persona cuidadora de menores (3–12 años)",
+      q1Opt2: "Madre / Padre / Persona cuidadora de menores de otras edades",
+      q1Opt3: "Profesional del ámbito educativo, social o sanitario",
+      q1Opt4: "Otro",
+      q2Label: "2. ¿Cómo has accedido a esta guía?",
+      q2Opt1: "Centro educativo / AFA",
+      q2Opt2: "Centro de salud",
+      q2Opt3: "Entidad social / Asociación vecinal",
+      q2Opt4: "Redes sociales / Entorno cercano",
+      q3Label: "3. Claridad y accesibilidad: ¿Te ha resultado fácil de leer, entender y navegar desde el móvil?",
+      q4Label: "4. Sensibilización: ¿Crees que los mensajes ayudan a reducir la culpa y normalizar la sobrecarga en la crianza?",
+      q5Label: "5. Utilidad práctica: ¿Consideras aplicables en tu día a día las pautas propuestas (pausa de 10 s, escuchar antes de corregir, límites con calma)?",
+      q6Label: "6. Conocimiento de recursos: ¿Has descubierto algún recurso gratuito o de apoyo en València que no conocías antes?",
+      q6Opt1: "Sí",
+      q6Opt2: "No",
+      q6Opt3: "Ya los conocía todos",
+      q7Label: "7. ¿Qué mejorarías, añadirías o quitarías de esta web para que fuera más útil para las familias?",
+      q7Placeholder: "Escribe tu sugerencia aquí (opcional)...",
+      evalSubmit: "Enviar valoración anónima",
+      evalErrorMissing: "Por favor, responde a las preguntas 1 a 6 antes de enviar.",
+      evalThanksTitle: "¡Muchas gracias por tu valoración!",
+      evalThanksText: "Tu respuesta anónima se ha registrado correctamente. Ayudará a evaluar la claridad y utilidad de esta campaña de crianza positiva.",
+      evalDownload: "Descargar respuesta (.csv)",
+      evalReset: "Enviar otra respuesta",
+      evalChipClarity: "Claridad",
+      evalChipAwareness: "Sensibilización",
+      evalChipUseful: "Utilidad",
+      evalChipResources: "Nuevos recursos"
     },
 
     en: {
@@ -176,6 +217,7 @@
       navOverload: "You're not alone",
       navTips: "Daily tips",
       navSelfcare: "Self-care",
+      navEval: "Feedback",
       navHelp: "Where to get help",
 
       heroEyebrow: "Positive parenting campaign · València 2026–2027",
@@ -313,7 +355,47 @@
       footerSources: "Sources & academic references (APA 7th ed.)",
       toastCopied: "Copied to clipboard",
       easyReadBanner: "Easy Read mode enabled: shorter sentences, single-column layout, and fewer visual distractions.",
-      easyReadExit: "Exit Easy Read"
+      easyReadExit: "Exit Easy Read",
+
+      s5Eyebrow: "05 · Your feedback helps",
+      s5Title: "Evaluation survey · \"Caring for the Caregiver\" campaign",
+      s5Intro: "Hi! This website is part of an academic pilot project for Social Work with Minors (Universitat de València). Your anonymous feedback helps us evaluate whether these materials are clear, useful, and accessible for parents and caregivers. It takes under 2 minutes.",
+      s5Disclaimer: "Note: This form is strictly for academic evaluation purposes; if you need immediate professional support, please use the official resources listed above.",
+      evalBlockA: "Block A · Basic profile",
+      evalBlockB: "Block B · Campaign evaluation",
+      evalBlockC: "Block C · Suggestions (optional)",
+      evalScaleHint: "Scale from 1 to 5, where 1 is Not at all and 5 is Very much.",
+      scaleLow: "1 · Not at all",
+      scaleHigh: "5 · Very much",
+      q1Label: "1. What is your relationship to parenting?",
+      q1Opt1: "Mother / Father / Caregiver of children (aged 3–12)",
+      q1Opt2: "Mother / Father / Caregiver of children of other ages",
+      q1Opt3: "Education, social work, or healthcare professional",
+      q1Opt4: "Other",
+      q2Label: "2. How did you access this guide?",
+      q2Opt1: "School / Family Association (AFA)",
+      q2Opt2: "Health center",
+      q2Opt3: "Community organization / Neighborhood association",
+      q2Opt4: "Social media / Personal network",
+      q3Label: "3. Clarity & accessibility: Was it easy to read, understand, and navigate on mobile?",
+      q4Label: "4. Awareness: Do the messages help reduce guilt and normalize parenting overload?",
+      q5Label: "5. Practical usefulness: Can you apply the suggested tips in daily life (10-second pause, listening before correcting, calm boundaries)?",
+      q6Label: "6. Resource awareness: Did you discover a free or local support resource in València you didn't know before?",
+      q6Opt1: "Yes",
+      q6Opt2: "No",
+      q6Opt3: "I already knew all of them",
+      q7Label: "7. What would you improve, add, or remove to make this website more useful for families?",
+      q7Placeholder: "Write your suggestion here (optional)...",
+      evalSubmit: "Submit anonymous feedback",
+      evalErrorMissing: "Please answer questions 1 to 6 before submitting.",
+      evalThanksTitle: "Thank you very much for your feedback!",
+      evalThanksText: "Your anonymous response has been recorded. It helps evaluate the clarity and usefulness of this positive parenting campaign.",
+      evalDownload: "Download response (.csv)",
+      evalReset: "Submit another response",
+      evalChipClarity: "Clarity",
+      evalChipAwareness: "Awareness",
+      evalChipUseful: "Usefulness",
+      evalChipResources: "New resources"
     }
   };
 
@@ -394,6 +476,12 @@
       const key = el.getAttribute("data-i18n-aria");
       const val = t(key);
       if (val) el.setAttribute("aria-label", val);
+    });
+
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      const val = t(key);
+      if (val) el.setAttribute("placeholder", val);
     });
 
     document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
@@ -568,6 +656,83 @@
 
   // Imprimir
   document.getElementById("btn-print")?.addEventListener("click", () => window.print());
+
+  // Cuestionario de evaluación anónimo (Bloques A, B y C)
+  const evalForm = document.getElementById("eval-form");
+  const evalError = document.getElementById("eval-error");
+  const evalThanks = document.getElementById("eval-thanks");
+  const evalSummary = document.getElementById("eval-summary");
+  let lastSubmission = null;
+
+  evalForm?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const data = new FormData(evalForm);
+    const requiredKeys = ["q1_perfil", "q2_acceso", "q3_claridad", "q4_sensibilizacion", "q5_utilidad", "q6_recursos"];
+    const missing = requiredKeys.some((k) => !data.get(k));
+
+    if (missing) {
+      evalError.textContent = t("evalErrorMissing");
+      evalError.hidden = false;
+      evalError.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+
+    evalError.hidden = true;
+    lastSubmission = {
+      fecha: new Date().toISOString(),
+      idioma: currentLang,
+      perfil: data.get("q1_perfil"),
+      acceso: data.get("q2_acceso"),
+      claridad_1a5: data.get("q3_claridad"),
+      sensibilizacion_1a5: data.get("q4_sensibilizacion"),
+      utilidad_1a5: data.get("q5_utilidad"),
+      recursos_nuevos: data.get("q6_recursos"),
+      mejora: (data.get("q7_mejora") || "").toString().trim()
+    };
+
+    try {
+      const prev = JSON.parse(localStorage.getItem("cqc_eval_responses") || "[]");
+      prev.push(lastSubmission);
+      localStorage.setItem("cqc_eval_responses", JSON.stringify(prev));
+    } catch {
+      // ignore storage errors
+    }
+
+    if (evalSummary) {
+      evalSummary.innerHTML = [
+        `${t("evalChipClarity")}: ${lastSubmission.claridad_1a5}/5`,
+        `${t("evalChipAwareness")}: ${lastSubmission.sensibilizacion_1a5}/5`,
+        `${t("evalChipUseful")}: ${lastSubmission.utilidad_1a5}/5`,
+        `${t("evalChipResources")}: ${lastSubmission.recursos_nuevos}`
+      ]
+        .map((txt) => `<span class="eval-chip">${txt}</span>`)
+        .join("");
+    }
+
+    evalForm.hidden = true;
+    evalThanks.hidden = false;
+    evalThanks.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
+  document.getElementById("btn-download-csv")?.addEventListener("click", () => {
+    if (!lastSubmission) return;
+    const headers = Object.keys(lastSubmission);
+    const row = headers.map((k) => `"${String(lastSubmission[k]).replace(/"/g, '""')}"`);
+    const csv = `${headers.join(",")}\n${row.join(",")}\n`;
+    const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "valoracion-cuidar-a-quien-cuida.csv";
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+
+  document.getElementById("btn-eval-reset")?.addEventListener("click", () => {
+    evalForm?.reset();
+    if (evalThanks) evalThanks.hidden = true;
+    if (evalForm) evalForm.hidden = false;
+  });
 
   // Inicializar idioma y lectura fácil
   setEasyRead(easyReadOn);

@@ -1024,6 +1024,225 @@ html[data-contrast="high"] #ayuda .eyebrow {
 }
 
 /* ==========================================================================
+   Sección 5: Cuestionario de evaluación
+   ========================================================================== */
+#evaluacion {
+  background: var(--agua-suave);
+  border-top: 2px solid var(--borde);
+}
+
+.eval-disclaimer {
+  font-size: 0.9em;
+  color: var(--tinta-suave);
+  background: var(--crema-suave);
+  border-left: 4px solid var(--petroleo);
+  padding: 0.7rem 1rem;
+  border-radius: var(--radio-sm);
+  max-width: none;
+  margin-bottom: 1.5rem;
+}
+
+.eval-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.eval-block {
+  background: var(--crema-suave);
+  border: 1.5px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.4rem 1.6rem;
+  box-shadow: var(--sombra);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.eval-block-title {
+  margin: 0;
+  padding-bottom: 0.55rem;
+  border-bottom: 1.5px solid var(--borde);
+  color: var(--petroleo-oscuro);
+}
+
+.eval-scale-hint {
+  margin: -0.4rem 0 0;
+  font-size: 0.9em;
+  font-weight: 700;
+  color: var(--petroleo);
+}
+
+.eval-question {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.eval-question legend,
+.eval-textarea-label {
+  display: block;
+  font-weight: 800;
+  color: var(--petroleo-oscuro);
+  margin-bottom: 0.65rem;
+  line-height: 1.35;
+}
+
+.radio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.radio-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--crema);
+  border: 1.5px solid var(--borde);
+  border-radius: var(--radio-sm);
+  padding: 0.65rem 0.85rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.94em;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.radio-option:hover {
+  border-color: var(--petroleo);
+}
+
+.radio-option:has(input:checked) {
+  background: var(--agua-suave);
+  border-color: var(--petroleo);
+  color: var(--petroleo-oscuro);
+}
+
+.radio-option input[type="radio"] {
+  accent-color: var(--petroleo);
+  width: 1.05rem;
+  height: 1.05rem;
+  flex-shrink: 0;
+}
+
+.scale-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+}
+
+.scale-edge {
+  font-size: 0.85em;
+  font-weight: 700;
+  color: var(--tinta-suave);
+}
+
+.scale-options {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.scale-pill {
+  position: relative;
+  cursor: pointer;
+}
+
+.scale-pill input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scale-pill span {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: var(--radio-sm);
+  background: var(--crema);
+  border: 1.5px solid var(--borde);
+  font-weight: 800;
+  color: var(--petroleo-oscuro);
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+.scale-pill:hover span {
+  border-color: var(--petroleo);
+}
+
+.scale-pill input:checked + span {
+  background: var(--petroleo);
+  border-color: var(--petroleo);
+  color: var(--crema);
+  transform: translateY(-1px);
+}
+
+.scale-pill input:focus-visible + span {
+  outline: 3px solid var(--tinta);
+  outline-offset: 2px;
+}
+
+.eval-textarea {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.96em;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radio-sm);
+  border: 1.5px solid var(--borde);
+  background: var(--crema);
+  color: var(--tinta);
+  resize: vertical;
+  min-height: 5.5rem;
+}
+
+.eval-textarea:focus {
+  border-color: var(--petroleo);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(47, 93, 107, 0.18);
+}
+
+.eval-error {
+  margin: 0;
+  background: var(--coral-suave);
+  border: 1.5px solid var(--coral);
+  color: var(--petroleo-oscuro);
+  padding: 0.7rem 1rem;
+  border-radius: var(--radio-sm);
+  font-weight: 800;
+}
+
+.eval-thanks {
+  background: var(--crema-suave);
+  border: 2px solid var(--petroleo);
+  border-radius: var(--radio);
+  padding: 1.75rem;
+  box-shadow: var(--sombra);
+}
+
+.eval-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.eval-chip {
+  background: var(--agua-suave);
+  color: var(--petroleo-oscuro);
+  font-size: 0.88em;
+  font-weight: 800;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+}
+
+/* ==========================================================================
    Footer & Referencias APA
    ========================================================================== */
 footer {
@@ -1237,6 +1456,14 @@ html[data-easy-read="true"] p {
   .hero-highlights {
     grid-template-columns: 1fr;
     gap: 0.55rem;
+  }
+
+  .radio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .eval-block {
+    padding: 1.15rem;
   }
 
   .qr-frame {

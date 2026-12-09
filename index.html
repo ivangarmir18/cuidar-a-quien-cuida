@@ -63,6 +63,7 @@
         <a href="#sobrecarga" data-i18n="navOverload">No estás solo/a</a>
         <a href="#pautas" data-i18n="navTips">Pautas</a>
         <a href="#cuidarte" data-i18n="navSelfcare">Cuidarte</a>
+        <a href="#evaluacion" data-i18n="navEval">Valoración</a>
         <a href="#ayuda" class="nav-cta" data-i18n="navHelp">Dónde pedir ayuda</a>
       </div>
     </nav>
@@ -459,6 +460,170 @@
               <button type="button" class="boton" id="btn-print" data-i18n="qrPrint">Imprimir / Guardar PDF</button>
               <button type="button" class="boton boton-secundario" id="btn-copy-page" data-i18n="qrCopy">Copiar enlace</button>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 5: Cuestionario de evaluación -->
+    <section id="evaluacion" class="bloque no-print">
+      <div class="contenedor">
+        <span class="eyebrow" data-i18n="s5Eyebrow">05 · Tu opinión nos ayuda</span>
+        <h2 data-i18n="s5Title">Cuestionario de valoración · Campaña «Cuidar a quien cuida»</h2>
+        <p class="section-intro" data-i18n="s5Intro">
+          ¡Hola! Esta web forma parte de un proyecto piloto académico de la asignatura Trabajo Social con Menores (Universitat de València). Tu opinión anónima nos ayuda a evaluar si estos materiales son claros, útiles y accesibles para madres, padres y personas cuidadoras. No te llevará más de 2 minutos.
+        </p>
+        <p class="eval-disclaimer" data-i18n="s5Disclaimer">
+          Nota: Este formulario tiene fines exclusivamente académicos y de evaluación; si necesitas apoyo profesional inmediato, consulta los recursos oficiales incluidos en la guía.
+        </p>
+
+        <form id="eval-form" class="eval-form" novalidate>
+          <!-- Bloque A -->
+          <div class="eval-block">
+            <h3 class="eval-block-title" data-i18n="evalBlockA">Bloque A · Perfil básico</h3>
+
+            <fieldset class="eval-question">
+              <legend data-i18n="q1Label">1. ¿Cuál es tu relación con la crianza?</legend>
+              <div class="radio-grid">
+                <label class="radio-option">
+                  <input type="radio" name="q1_perfil" value="Cuidador/a (3-12 años)" required>
+                  <span data-i18n="q1Opt1">Madre / Padre / Persona cuidadora de menores (3–12 años)</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="q1_perfil" value="Cuidador/a (otras edades)">
+                  <span data-i18n="q1Opt2">Madre / Padre / Persona cuidadora de menores de otras edades</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="q1_perfil" value="Profesional educativo/social/sanitario">
+                  <span data-i18n="q1Opt3">Profesional del ámbito educativo, social o sanitario</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="q1_perfil" value="Otro">
+                  <span data-i18n="q1Opt4">Otro</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="eval-question">
+              <legend data-i18n="q2Label">2. ¿Cómo has accedido a esta guía?</legend>
+              <div class="radio-grid">
+                <label class="radio-option">
+                  <input type="radio" name="q2_acceso" value="Centro educativo / AFA" required>
+                  <span data-i18n="q2Opt1">Centro educativo / AFA</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="q2_acceso" value="Centro de salud">
+                  <span data-i18n="q2Opt2">Centro de salud</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="q2_acceso" value="Entidad social / Asociación vecinal">
+                  <span data-i18n="q2Opt3">Entidad social / Asociación vecinal</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="q2_acceso" value="Redes sociales / Entorno cercano">
+                  <span data-i18n="q2Opt4">Redes sociales / Entorno cercano</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <!-- Bloque B -->
+          <div class="eval-block">
+            <h3 class="eval-block-title" data-i18n="evalBlockB">Bloque B · Valoración de la campaña</h3>
+            <p class="eval-scale-hint" data-i18n="evalScaleHint">Escala del 1 al 5, donde 1 es Nada y 5 es Mucho.</p>
+
+            <fieldset class="eval-question">
+              <legend data-i18n="q3Label">3. Claridad y accesibilidad: ¿Te ha resultado fácil de leer, entender y navegar desde el móvil?</legend>
+              <div class="scale-row" role="radiogroup">
+                <span class="scale-edge" data-i18n="scaleLow">1 · Nada</span>
+                <div class="scale-options">
+                  <label class="scale-pill"><input type="radio" name="q3_claridad" value="1" required><span>1</span></label>
+                  <label class="scale-pill"><input type="radio" name="q3_claridad" value="2"><span>2</span></label>
+                  <label class="scale-pill"><input type="radio" name="q3_claridad" value="3"><span>3</span></label>
+                  <label class="scale-pill"><input type="radio" name="q3_claridad" value="4"><span>4</span></label>
+                  <label class="scale-pill"><input type="radio" name="q3_claridad" value="5"><span>5</span></label>
+                </div>
+                <span class="scale-edge" data-i18n="scaleHigh">5 · Mucho</span>
+              </div>
+            </fieldset>
+
+            <fieldset class="eval-question">
+              <legend data-i18n="q4Label">4. Sensibilización: ¿Crees que los mensajes ayudan a reducir la culpa y normalizar la sobrecarga en la crianza?</legend>
+              <div class="scale-row" role="radiogroup">
+                <span class="scale-edge" data-i18n="scaleLow">1 · Nada</span>
+                <div class="scale-options">
+                  <label class="scale-pill"><input type="radio" name="q4_sensibilizacion" value="1" required><span>1</span></label>
+                  <label class="scale-pill"><input type="radio" name="q4_sensibilizacion" value="2"><span>2</span></label>
+                  <label class="scale-pill"><input type="radio" name="q4_sensibilizacion" value="3"><span>3</span></label>
+                  <label class="scale-pill"><input type="radio" name="q4_sensibilizacion" value="4"><span>4</span></label>
+                  <label class="scale-pill"><input type="radio" name="q4_sensibilizacion" value="5"><span>5</span></label>
+                </div>
+                <span class="scale-edge" data-i18n="scaleHigh">5 · Mucho</span>
+              </div>
+            </fieldset>
+
+            <fieldset class="eval-question">
+              <legend data-i18n="q5Label">5. Utilidad práctica: ¿Consideras aplicables en tu día a día las pautas propuestas (pausa de 10 s, escuchar antes de corregir, límites con calma)?</legend>
+              <div class="scale-row" role="radiogroup">
+                <span class="scale-edge" data-i18n="scaleLow">1 · Nada</span>
+                <div class="scale-options">
+                  <label class="scale-pill"><input type="radio" name="q5_utilidad" value="1" required><span>1</span></label>
+                  <label class="scale-pill"><input type="radio" name="q5_utilidad" value="2"><span>2</span></label>
+                  <label class="scale-pill"><input type="radio" name="q5_utilidad" value="3"><span>3</span></label>
+                  <label class="scale-pill"><input type="radio" name="q5_utilidad" value="4"><span>4</span></label>
+                  <label class="scale-pill"><input type="radio" name="q5_utilidad" value="5"><span>5</span></label>
+                </div>
+                <span class="scale-edge" data-i18n="scaleHigh">5 · Mucho</span>
+              </div>
+            </fieldset>
+
+            <fieldset class="eval-question">
+              <legend data-i18n="q6Label">6. Conocimiento de recursos: ¿Has descubierto algún recurso gratuito o de apoyo en València que no conocías antes?</legend>
+              <div class="radio-inline">
+                <label class="radio-option">
+                  <input type="radio" name="q6_recursos" value="Sí" required>
+                  <span data-i18n="q6Opt1">Sí</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="q6_recursos" value="No">
+                  <span data-i18n="q6Opt2">No</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="q6_recursos" value="Ya los conocía todos">
+                  <span data-i18n="q6Opt3">Ya los conocía todos</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <!-- Bloque C -->
+          <div class="eval-block">
+            <h3 class="eval-block-title" data-i18n="evalBlockC">Bloque C · Mejora (opcional)</h3>
+            <div class="eval-question">
+              <label class="eval-textarea-label" for="q7-mejora" data-i18n="q7Label">
+                7. ¿Qué mejorarías, añadirías o quitarías de esta web para que fuera más útil para las familias?
+              </label>
+              <textarea id="q7-mejora" name="q7_mejora" rows="3" class="eval-textarea" placeholder="Escribe tu sugerencia aquí (opcional)..." data-i18n-placeholder="q7Placeholder"></textarea>
+            </div>
+          </div>
+
+          <p class="eval-error" id="eval-error" role="alert" hidden></p>
+
+          <div class="botones" style="margin-top:0.5rem">
+            <button type="submit" class="boton" data-i18n="evalSubmit">Enviar valoración anónima</button>
+          </div>
+        </form>
+
+        <!-- Confirmación tras enviar -->
+        <div id="eval-thanks" class="eval-thanks" role="status" aria-live="polite" hidden>
+          <h3 data-i18n="evalThanksTitle">¡Muchas gracias por tu valoración!</h3>
+          <p data-i18n="evalThanksText">
+            Tu respuesta anónima se ha registrado correctamente. Ayudará a evaluar la claridad y utilidad de esta campaña de crianza positiva.
+          </p>
+          <div class="eval-summary" id="eval-summary"></div>
+          <div class="botones">
+            <button type="button" class="boton" id="btn-download-csv" data-i18n="evalDownload">Descargar respuesta (.csv)</button>
+            <button type="button" class="boton boton-secundario" id="btn-eval-reset" data-i18n="evalReset">Enviar otra respuesta</button>
           </div>
         </div>
       </div>
