@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es" data-font-scale="md" data-contrast="normal" data-easy-read="false">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuidar a quien cuida · Claves de crianza positiva</title>
+  <meta name="description" content="Pautas sencillas, accesibles y recursos gratuitos de apoyo en València para madres, padres y otras personas cuidadoras. Sin culpa y sin prisas.">
+  <meta property="og:title" content="Cuidar a quien cuida · Claves de crianza positiva">
+  <meta property="og:description" content="Un espacio breve, visual y sin juicios para madres, padres y personas cuidadoras en València. Bilingüe (ES/EN) y accesible.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal" data-i18n="skip">Saltar al contenido principal</a>
+
+  <!-- Barra de accesibilidad e idioma -->
+  <div class="a11y-bar" role="region" aria-label="Accesibilidad e idioma" data-i18n-aria="a11yRegion">
+    <div class="a11y-inner">
+      <span class="a11y-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+          <line x1="9" y1="9" x2="9.01" y2="9"></line>
+          <line x1="15" y1="9" x2="15.01" y2="9"></line>
+        </svg>
+        <span data-i18n="a11yNote">Web visual, bilingüe y accesible para personas sordas</span>
+      </span>
+
+      <div class="a11y-controls">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="a11y-btn is-active" data-lang-btn="es" aria-pressed="true">ES</button>
+          <button type="button" class="a11y-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="a11y-btn" id="btn-easy-read" aria-pressed="false" data-i18n="btnEasyRead">
+          Lectura fácil
+        </button>
+
+        <button type="button" class="a11y-btn" id="btn-contrast" aria-pressed="false" data-i18n="btnContrast">
+          Alto contraste
+        </button>
+
+        <button type="button" class="a11y-btn" id="btn-font-dec" aria-label="Reducir tamaño de texto" data-i18n-aria="fontDecAria">A−</button>
+        <button type="button" class="a11y-btn" id="btn-font-inc" aria-label="Aumentar tamaño de texto" data-i18n-aria="fontIncAria">A+</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegación principal -->
+  <header class="menu">
+    <nav aria-label="Principal" data-i18n-aria="navAria">
+      <a class="marca" href="#inicio">
+        <span class="marca-icono" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+          </svg>
+        </span>
+        <span data-i18n="brand">Cuidar a quien cuida</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" data-i18n="menuBtn">
+        Menú
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#inicio" data-i18n="navHome">Inicio</a>
+        <a href="#sobrecarga" data-i18n="navOverload">No estás solo/a</a>
+        <a href="#pautas" data-i18n="navTips">Pautas</a>
+        <a href="#cuidarte" data-i18n="navSelfcare">Cuidarte</a>
+        <a href="#ayuda" class="nav-cta" data-i18n="navHelp">Dónde pedir ayuda</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Portada -->
+    <section id="inicio" class="portada">
+      <div class="contenedor hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="heroEyebrow">Campaña de crianza positiva · València 2026–2027</span>
+          <h1 data-i18n="heroTitle">Criar cansa. Pedir ayuda también es cuidar.</h1>
+          <p class="lema" data-i18n="heroLead">
+            Un espacio breve, visual y sin juicios para madres, padres y otras personas cuidadoras de niños y niñas de 3 a 12 años.
+          </p>
+
+          <div class="botones">
+            <a class="boton" href="#sobrecarga" data-i18n="heroCtaStart">Empezar</a>
+            <a class="boton boton-secundario" href="#ayuda" data-i18n="heroCtaResources">Ver recursos en València</a>
+          </div>
+
+          <ul class="trust-pills" aria-label="Claves de esta campaña">
+            <li data-i18n="pillNoGuilt">Sin culpa ni juicios</li>
+            <li data-i18n="pillVisual">100% visual (sin audio obligatorio)</li>
+            <li data-i18n="pillFree">Recursos gratuitos en València</li>
+          </ul>
+        </div>
+
+        <aside class="hero-visual" aria-label="Ilustración sobre el cuidado compartido">
+          <svg viewBox="0 0 360 250" role="img" aria-label="Ilustración cálida de apoyo familiar y acompañamiento" xmlns="http://www.w3.org/2000/svg">
+            <rect width="360" height="250" rx="20" fill="#FFFDF8"/>
+            <circle cx="84" cy="70" r="46" fill="#8CC5B0" opacity="0.45"/>
+            <circle cx="285" cy="185" r="54" fill="#F6D98B" opacity="0.6"/>
+            <circle cx="275" cy="68" r="28" fill="#F28C6F" opacity="0.5"/>
+            <!-- Figura adulta -->
+            <circle cx="145" cy="92" r="26" fill="#2F5D6B"/>
+            <path d="M92 206 C92 152, 118 128, 145 128 C172 128, 198 152, 198 206 Z" fill="#2F5D6B"/>
+            <!-- Figura infantil -->
+            <circle cx="218" cy="126" r="19" fill="#F28C6F"/>
+            <path d="M180 206 C180 168, 197 152, 218 152 C239 152, 256 168, 256 206 Z" fill="#F28C6F"/>
+            <!-- Arco de cuidado / abrazo -->
+            <path d="M148 155 C172 145, 192 162, 214 166" fill="none" stroke="#FFF8EC" stroke-width="8" stroke-linecap="round"/>
+            <!-- Corazón simbólico -->
+            <path d="M186 78 C186 68, 199 65, 203 74 C207 65, 220 68, 220 78 C220 90, 203 101, 203 101 C203 101, 186 90, 186 78 Z" fill="#F28C6F"/>
+            <!-- Suelo suave -->
+            <line x1="56" y1="206" x2="304" y2="206" stroke="#1F3F4A" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+          </svg>
+          <div class="hero-visual-caption" data-i18n="heroCaption">
+            No hace falta hacerlo perfecto: cuando cuidas tu bienestar, también proteges a la infancia.
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Sección 1: Sobrecarga -->
+    <section id="sobrecarga" class="bloque">
+      <div class="contenedor">
+        <span class="eyebrow" data-i18n="s1Eyebrow">01 · Reconocer la sobrecarga</span>
+        <h2 data-i18n="s1Title">No estás solo/a</h2>
+
+        <div class="story-box">
+          <p data-i18n="s1P1">
+            A veces falta tiempo, falta dinero o falta alguien que eche una mano. Todo eso pesa, y se nota en el día a día.
+          </p>
+          <p data-i18n="s1P2">
+            Sentirse desbordado no hace a nadie un mal padre o una mala madre. Muchas veces es sobrecarga, y tiene que ver con las circunstancias en las que se cuida más que con las ganas o la capacidad.
+          </p>
+          <p data-i18n="s1P3">
+            Reconocerlo es el primer paso. No hace falta hacerlo perfecto: ya haces mucho.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon card-icon--agua" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s1C1Title">El contexto pesa</h3>
+            <p data-i18n="s1C1Text">Horarios extensos, presión económica o falta de apoyo generan agotamiento real. No es un fallo personal.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon card-icon--amarillo" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s1C2Title">Todas las familias cuentan</h3>
+            <p data-i18n="s1C2Text">Monoparentales, biparentales, homoparentales, reconstituidas o familias extensas: esta campaña es para todas.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon card-icon--coral" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s1C3Title">Cuidar también protege</h3>
+            <p data-i18n="s1C3Text">Cuando las personas cuidadoras tienen respiro y apoyo, baja la tensión en casa y mejora el vínculo con los menores.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 2: Pautas -->
+    <section id="pautas" class="bloque">
+      <div class="contenedor">
+        <span class="eyebrow" data-i18n="s2Eyebrow">02 · En los momentos de tensión</span>
+        <h2 data-i18n="s2Title">Pautas sencillas para el día a día</h2>
+        <p class="section-intro" data-i18n="s2Intro">
+          Ideas cortas para los momentos difíciles. Prueba la que te venga bien hoy y deja el resto.
+        </p>
+
+        <div class="pautas-grid">
+          <article class="pauta-card">
+            <span class="pauta-num" aria-hidden="true">1</span>
+            <h3 data-i18n="s2P1Title">Cuando todo se acelera, para unos segundos</h3>
+            <p data-i18n="s2P1Text">
+              Antes de responder, respira hondo. Unos segundos bastan para bajar el pulso y contestar con más calma.
+            </p>
+            <p class="pauta-ejemplo" data-i18n="s2P1Tip">Frase útil: «Necesito un minuto para calmarme y ahora hablamos».</p>
+          </article>
+
+          <article class="pauta-card">
+            <span class="pauta-num" aria-hidden="true">2</span>
+            <h3 data-i18n="s2P2Title">Escucha antes de corregir</h3>
+            <p data-i18n="s2P2Text">
+              Pregunta «¿qué te ha pasado?» y deja que termine de contarlo. Muchas veces la conducta intenta decirnos algo que no sabe expresar.
+            </p>
+            <p class="pauta-ejemplo" data-i18n="s2P2Tip">Frase útil: «Veo que estás enfadado/a, cuéntame qué ha pasado».</p>
+          </article>
+
+          <article class="pauta-card">
+            <span class="pauta-num" aria-hidden="true">3</span>
+            <h3 data-i18n="s2P3Title">Pon límites con calma</h3>
+            <p data-i18n="s2P3Text">
+              Explica el porqué de la norma, sin humillar ni usar castigo físico. Se puede ser firme y cariñoso a la vez.
+            </p>
+            <p class="pauta-ejemplo" data-i18n="s2P3Tip">Frase útil: «No se pega porque hace daño; vamos a buscar otra solución».</p>
+          </article>
+        </div>
+
+        <!-- Widget visual de pausa (sin audio, accesible para personas sordas) -->
+        <div class="pausa-widget" aria-live="polite">
+          <div class="breath-stage">
+            <div class="breath-ring" id="breath-ring">
+              <span id="breath-cue" data-i18n="breathReady">Listo/a</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 data-i18n="breathTitle">Prueba ahora: pausa visual de 10 segundos</h3>
+            <p data-i18n="breathDesc">
+              Guía 100% visual (sin sonido) para frenar en un momento de estrés. Sigue el ritmo del círculo: inhala 4 s, mantén 2 s y exhala 4 s.
+            </p>
+            <div class="breath-meta">
+              <button type="button" class="boton" id="btn-breath" data-i18n="breathStart">Iniciar pausa</button>
+              <span class="breath-status" id="breath-status" data-i18n="breathHint">Pulsa para empezar un ciclo suave.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 3: Cuidarte -->
+    <section id="cuidarte" class="bloque">
+      <div class="contenedor">
+        <span class="eyebrow" data-i18n="s3Eyebrow">03 · Autocuidado realista</span>
+        <h2 data-i18n="s3Title">Cuidarte también es criar</h2>
+        <p class="section-intro" data-i18n="s3Intro">
+          Para cuidar bien hay que estar bien. Descansar, pedir ayuda o hablar con alguien de confianza no es egoísmo: forma parte de una crianza positiva.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon card-icon--petroleo" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s3C1Title">Un rato corto solo para ti</h3>
+            <p data-i18n="s3C1Text">Busca un rato al día solo para ti, aunque sean 10 minutos para tomar algo tranquilo/a o despejar la mente.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon card-icon--petroleo" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s3C2Title">Pide relevo sin culpa</h3>
+            <p data-i18n="s3C2Text">Pide relevo a alguien cercano —pareja, familia, amistades o red vecinal— cuando notes que estás al límite.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon card-icon--petroleo" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s3C3Title">Ponle palabras a cómo estás</h3>
+            <p data-i18n="s3C3Text">Cuenta cómo te sientes a una persona de confianza o acude a un recurso profesional. Compartirlo alivia.</p>
+          </article>
+        </div>
+
+        <div class="cuidarte-banner">
+          <p data-i18n="s3Banner">¿Necesitas orientación profesional o un espacio gratuito en València?</p>
+          <a class="boton" href="#ayuda" data-i18n="s3BannerBtn">Explorar recursos de apoyo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 4: Recursos en València -->
+    <section id="ayuda" class="bloque">
+      <div class="contenedor">
+        <span class="eyebrow" data-i18n="s4Eyebrow">04 · Red de apoyo en València</span>
+        <h2 data-i18n="s4Title">Dónde pedir ayuda</h2>
+        <p class="section-intro" data-i18n="s4Intro">
+          Si necesitas orientación, formación o que alguien te acompañe, estos son los recursos reales y gratuitos o sociales a los que puedes acudir en València.
+        </p>
+
+        <!-- Aviso de accesibilidad para personas sordas -->
+        <div class="deaf-banner" role="note">
+          <div class="deaf-banner-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 data-i18n="deafTitle">Accesibilidad para personas sordas o con discapacidad auditiva</h3>
+            <p data-i18n-html="deafDesc">
+              Todos los recursos incluyen <strong>contacto por escrito (correo electrónico o WhatsApp/SMS)</strong> para que no necesites hacer llamadas de voz. Si deseas llamar a un servicio público en Lengua de Signos Española (LSE), puedes usar gratuitamente la plataforma de videointerpretación <a href="https://www.svisual.org/" target="_blank" rel="noopener noreferrer">SVIsual</a>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filtros -->
+        <div class="filtros" role="group" aria-label="Filtrar recursos por tipo" data-i18n-aria="filterAria">
+          <button type="button" class="filtro-btn" data-filter="all" aria-pressed="true" data-i18n="filterAll">Todos (6)</button>
+          <button type="button" class="filtro-btn" data-filter="publico" aria-pressed="false" data-i18n="filterPublic">Públicos</button>
+          <button type="button" class="filtro-btn" data-filter="social" aria-pressed="false" data-i18n="filterSocial">Entidad social</button>
+          <button type="button" class="filtro-btn" data-filter="directo" aria-pressed="false" data-i18n="filterDirect">Entorno y campaña</button>
+        </div>
+
+        <div class="recursos-grid">
+          <!-- 1. Escuela de Madres y Padres -->
+          <article class="recurso-card" data-category="publico">
+            <div class="recurso-badges">
+              <span class="badge badge--publico" data-i18n="badgePublicFree">Recurso público y gratuito</span>
+              <span class="badge badge--texto" data-i18n="badgeText">Contacto por email</span>
+            </div>
+            <h3 data-i18n="r1Title">Escuela de Madres y Padres · Ayuntamiento de València</h3>
+            <p class="recurso-desc" data-i18n="r1Desc">
+              Programa del Servicio de Adicciones y el Área de Prevención Familiar para familias con hijos e hijas en escuelas infantiles, Primaria y Secundaria. Trabaja habilidades parentales, educación emocional, normas y límites, autoestima, resolución de conflictos y prevención de adicciones en 6–8 sesiones presenciales (90 min).
+            </p>
+            <ul class="recurso-detalles">
+              <li><strong data-i18n="lblPhone">Teléfonos:</strong> 962 082 028 / 962 082 029 (<span data-i18n="r1Hours">L–V, 8:30 a 14:00 h</span>)</li>
+              <li><strong data-i18n="lblEmail">Correo:</strong> pmdfamiliar@valencia.es</li>
+              <li><strong data-i18n="lblAddress">Dirección:</strong> C/ Amadeo de Saboya, 11, planta baja, patio D, 46010 València</li>
+              <li><strong data-i18n="lblContact">Contacto:</strong> Ana Sánchez (<span data-i18n="r1Area">Área de Prevención Familiar</span>)</li>
+            </ul>
+            <p class="recurso-nota" data-i18n="r1Note">
+              Curso 2026–2027: plazo ordinario del 21 de septiembre al 30 de octubre de 2026. Conviene consultar por teléfono o correo posibles plazas o nuevas convocatorias.
+            </p>
+            <div class="recurso-acciones">
+              <a class="accion-chip accion-chip--primaria" href="mailto:pmdfamiliar@valencia.es" data-i18n="actEmail">Escribir correo</a>
+              <a class="accion-chip" href="tel:+34962082028">962 082 028</a>
+              <button type="button" class="accion-chip" data-copy="pmdfamiliar@valencia.es" data-i18n="actCopyEmail">Copiar email</button>
+              <a class="accion-chip" href="https://www.valencia.es/" target="_blank" rel="noopener noreferrer" data-i18n="actOfficial">Web oficial</a>
+            </div>
+          </article>
+
+          <!-- 2. CMSS -->
+          <article class="recurso-card" data-category="publico">
+            <div class="recurso-badges">
+              <span class="badge badge--publico" data-i18n="badgePublic13">Recurso público · 13 sedes</span>
+              <span class="badge badge--texto" data-i18n="badgeText">Contacto por email</span>
+            </div>
+            <h3 data-i18n="r2Title">Centros Municipales de Servicios Sociales (CMSS)</h3>
+            <p class="recurso-desc" data-i18n="r2Desc">
+              Puerta de entrada a los servicios sociales de València según tu zona de residencia. Ofrecen información sobre ayudas y prestaciones, apoyo ante dificultades familiares, prevención ante vulnerabilidad infantil y derivación a recursos especializados.
+            </p>
+            <ul class="recurso-detalles">
+              <li><strong data-i18n="lblPhoneFree">Central gratuita:</strong> 900 927 567 (<span data-i18n="r2Hours">L–V laborables, 9:00 a 14:00 h</span>)</li>
+              <li><strong data-i18n="lblEmail">Correo:</strong> infoservicissocials@valencia.es</li>
+              <li><strong data-i18n="lblCoverage">Cobertura:</strong> <span data-i18n="r2Coverage">13 sedes en València (cita previa según domicilio)</span></li>
+            </ul>
+            <div class="recurso-acciones">
+              <a class="accion-chip accion-chip--primaria" href="mailto:infoservicissocials@valencia.es" data-i18n="actEmail">Escribir correo</a>
+              <a class="accion-chip" href="tel:+34900927567">900 927 567</a>
+              <button type="button" class="accion-chip" data-copy="900 927 567" data-i18n="actCopyPhone">Copiar teléfono</button>
+              <a class="accion-chip" href="https://www.valencia.es/es/servicios-sociales" target="_blank" rel="noopener noreferrer" data-i18n="actOfficial">Web oficial</a>
+            </div>
+          </article>
+
+          <!-- 3. EMAFI Cooperativa -->
+          <article class="recurso-card" data-category="social">
+            <div class="recurso-badges">
+              <span class="badge badge--social" data-i18n="badgeSocial">Entidad social</span>
+              <span class="badge badge--texto" data-i18n="badgeText">Contacto por email</span>
+            </div>
+            <h3 data-i18n="r3Title">EMAFI Cooperativa</h3>
+            <p class="recurso-desc" data-i18n="r3Desc">
+              Cooperativa de iniciativa social en València que desarrolla programas de intervención y acompañamiento familiar: escuelas de familia y talleres para madres y padres sobre parentalidad positiva, vínculos afectivos y resolución de conflictos.
+            </p>
+            <ul class="recurso-detalles">
+              <li><strong data-i18n="lblPhone">Teléfonos:</strong> 96 354 01 29 · <span data-i18n="lblMobile">Móvil:</span> 654 32 96 82</li>
+              <li><strong data-i18n="lblEmail">Correo:</strong> info@emafi.com</li>
+              <li><strong data-i18n="lblAddress">Dirección:</strong> C/ Guillem de Castro, 59, 1.º, València (<span data-i18n="r3Appt">con cita previa</span>)</li>
+            </ul>
+            <div class="recurso-acciones">
+              <a class="accion-chip accion-chip--primaria" href="mailto:info@emafi.com" data-i18n="actEmail">Escribir correo</a>
+              <a class="accion-chip" href="tel:+34963540129">96 354 01 29</a>
+              <a class="accion-chip" href="tel:+34654329682">654 32 96 82</a>
+              <a class="accion-chip" href="https://www.emafi.com/" target="_blank" rel="noopener noreferrer" data-i18n="actOfficial">Web oficial</a>
+            </div>
+          </article>
+
+          <!-- 4. Teléfono y mensajería de la campaña -->
+          <article class="recurso-card" data-category="directo">
+            <div class="recurso-badges">
+              <span class="badge badge--directo" data-i18n="badgeCampaign">Contacto de la campaña</span>
+              <span class="badge badge--texto" data-i18n="badgeWhatsapp">WhatsApp / SMS</span>
+            </div>
+            <h3 data-i18n="r4Title">Teléfono y mensajería de la campaña</h3>
+            <p class="recurso-desc" data-i18n="r4Desc">
+              Punto de consulta directa sobre los materiales de la campaña «Cuidar a quien cuida» y orientación inicial hacia los recursos disponibles en València. Disponible por texto (WhatsApp y SMS) para garantizar la accesibilidad de personas sordas.
+            </p>
+            <ul class="recurso-detalles">
+              <li><strong data-i18n="lblPhone">Teléfono / WhatsApp:</strong> 674 32 56 78</li>
+              <li><strong data-i18n="lblEmail">Correo del autor:</strong> cabelloruben5@gmail.com</li>
+            </ul>
+            <div class="recurso-acciones">
+              <a class="accion-chip accion-chip--primaria" href="https://wa.me/34674325678" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="accion-chip" href="sms:+34674325678">SMS</a>
+              <a class="accion-chip" href="tel:+34674325678">674 32 56 78</a>
+              <button type="button" class="accion-chip" data-copy="674 32 56 78" data-i18n="actCopyPhone">Copiar teléfono</button>
+            </div>
+          </article>
+
+          <!-- 5. Centro de salud -->
+          <article class="recurso-card" data-category="publico">
+            <div class="recurso-badges">
+              <span class="badge badge--publico" data-i18n="badgeHealth">Sanidad pública · GVA Salut</span>
+            </div>
+            <h3 data-i18n="r5Title">Centro de salud de referencia</h3>
+            <p class="recurso-desc" data-i18n="r5Desc">
+              Tu equipo de pediatría, enfermería y trabajo social sanitario en el centro de salud asignado puede orientarte sobre descanso, desarrollo infantil, salud emocional y derivación a apoyo familiar.
+            </p>
+            <ul class="recurso-detalles">
+              <li><strong data-i18n="lblAccess">Acceso:</strong> <span data-i18n="r5Access">Cita previa en tu centro de salud o mediante la app GVA +Salut</span></li>
+            </ul>
+            <div class="recurso-acciones">
+              <a class="accion-chip accion-chip--primaria" href="https://www.san.gva.es/" target="_blank" rel="noopener noreferrer" data-i18n="actGva">Portal GVA Salut</a>
+            </div>
+          </article>
+
+          <!-- 6. Centro educativo (orientación y AFA) -->
+          <article class="recurso-card" data-category="directo">
+            <div class="recurso-badges">
+              <span class="badge badge--directo" data-i18n="badgeSchool">Entorno educativo</span>
+              <span class="badge badge--texto" data-i18n="badgeText">Contacto por email</span>
+            </div>
+            <h3 data-i18n="r6Title">Orientación escolar y AFA · CEIP Benimaclet</h3>
+            <p class="recurso-desc" data-i18n="r6Desc">
+              Punto de referencia educativo para familias de Primaria e Infantil: tutorías, departamento de orientación escolar y actividades de la Asociación de Familias del Alumnado (AFA) del barrio.
+            </p>
+            <ul class="recurso-detalles">
+              <li><strong data-i18n="lblAddress">Centro:</strong> CEIP Benimaclet · València (<span data-i18n="r6Example">centro colaborador de ejemplo</span>)</li>
+              <li><strong data-i18n="lblEmail">Correo:</strong> orientacion@ceipbenimaclet.edu.es</li>
+            </ul>
+            <div class="recurso-acciones">
+              <a class="accion-chip accion-chip--primaria" href="mailto:orientacion@ceipbenimaclet.edu.es" data-i18n="actEmail">Escribir correo</a>
+              <button type="button" class="accion-chip" data-copy="orientacion@ceipbenimaclet.edu.es" data-i18n="actCopyEmail">Copiar email</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Panel QR real -->
+        <div class="qr-panel">
+          <div class="qr-frame">
+            <img src="qr-code.svg" alt="Código QR que enlaza con esta página web: Cuidar a quien cuida" width="160" height="160">
+          </div>
+          <div>
+            <h3 data-i18n="qrTitle">Lleva esta guía en tu móvil o compártela</h3>
+            <p data-i18n="qrDesc">
+              Escanea este código QR desde cualquier teléfono para volver a las pautas y teléfonos de València cuando lo necesites, o imprime esta página como hoja de consulta.
+            </p>
+            <div class="qr-url">https://ivangarmir18.github.io/cuidar-a-quien-cuida/</div>
+            <div class="botones no-print" style="margin-top:0">
+              <button type="button" class="boton" id="btn-print" data-i18n="qrPrint">Imprimir / Guardar PDF</button>
+              <button type="button" class="boton boton-secundario" data-copy="https://ivangarmir18.github.io/cuidar-a-quien-cuida/" data-i18n="qrCopy">Copiar enlace</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <div class="footer-grid">
+        <div class="footer-meta">
+          <p><strong data-i18n="brand">Cuidar a quien cuida</strong> · <span data-i18n="footerCourse">Trabajo académico de Trabajo Social con Menores (Gr.G-XAPOYO, 33546), Universitat de València · Curso 2026–2027.</span></p>
+          <p data-i18n-html="footerAuthors">
+            <strong>Autoría del proyecto:</strong> Rubén Cabello de Alba Miranda · <strong>Diseño y desarrollo web:</strong> Iván García Miranda.
+          </p>
+        </div>
+        <div class="footer-meta">
+          <p data-i18n="footerA11y">
+            Diseñada con criterios de lectura clara, alto contraste opcional, navegación por teclado y contacto escrito accesible para personas sordas.
+          </p>
+        </div>
+      </div>
+
+      <details>
+        <summary data-i18n="footerSources">Fuentes y referencias bibliográficas (APA 7.ª ed.)</summary>
+        <ol class="apa-list">
+          <li>Capano, A., &amp; Ubach, A. (2013). Estilos parentales, parentalidad positiva y formación de padres. <em>Ciencias Psicológicas</em>, 7(1), 83–95. <a href="https://dialnet.unirioja.es/servlet/articulo?codigo=4265617" target="_blank" rel="noopener noreferrer">https://dialnet.unirioja.es/servlet/articulo?codigo=4265617</a></li>
+          <li>Conger, R. D., &amp; Conger, K. J. (2002). Resilience in Midwestern families: Selected findings from the first decade of a prospective, longitudinal study. <em>Journal of Marriage and Family</em>, 64(2), 361–373. <a href="https://doi.org/10.1111/j.1741-3737.2002.00361.x" target="_blank" rel="noopener noreferrer">https://doi.org/10.1111/j.1741-3737.2002.00361.x</a></li>
+          <li>Consejo de Europa. (2006). <em>Recomendación Rec(2006)19 del Comité de Ministros a los Estados miembros sobre políticas de apoyo al ejercicio positivo de la parentalidad</em>. <a href="https://www.dsca.gob.es/sites/default/files/derechos-sociales/recomendacionConsejoEurop2006df_0.pdf" target="_blank" rel="noopener noreferrer">https://www.dsca.gob.es/.../recomendacionConsejoEurop2006df_0.pdf</a></li>
+          <li>Fang, Y., Luo, J., Boele, M., Windhorst, D., van Grieken, A., &amp; Raat, H. (2024). Parent, child, and situational factors associated with parenting stress: A systematic review. <em>European Child &amp; Adolescent Psychiatry</em>, 33, 1687–1705. <a href="https://doi.org/10.1007/s00787-022-02027-1" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s00787-022-02027-1</a></li>
+          <li>Gershoff, E. T., &amp; Grogan-Kaylor, A. (2016). Spanking and child outcomes: Old controversies and new meta-analyses. <em>Journal of Family Psychology</em>, 30(4), 453–469. <a href="https://doi.org/10.1037/fam0000191" target="_blank" rel="noopener noreferrer">https://doi.org/10.1037/fam0000191</a></li>
+          <li>Martínez-González, R. A., Rodríguez-Ruiz, B., Álvarez-Blanco, L., &amp; Becedóniz-Vázquez, C. (2016). Evidencias del fomento de la parentalidad positiva mediante el Programa-Guía para el Desarrollo de Competencias Emocionales, Educativas y Parentales. <em>Psychosocial Intervention</em>, 25(2), 111–117. <a href="https://doi.org/10.1016/j.psi.2016.04.001" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.psi.2016.04.001</a></li>
+          <li>Masarik, A. S., &amp; Conger, R. D. (2017). Stress and child development: A review of the Family Stress Model. <em>Current Opinion in Psychology</em>, 13, 85–90. <a href="https://doi.org/10.1016/j.copsyc.2016.05.008" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.copsyc.2016.05.008</a></li>
+          <li>Morán Del Castillo, M., &amp; Martín Ayala, J. L. (2025). Parentalidad positiva y prevención de la población infanto-juvenil con relación a su salud mental: una revisión actualizada. <em>Psykhe</em>, 34. <a href="https://doi.org/10.7764/psykhe.2022.49413" target="_blank" rel="noopener noreferrer">https://doi.org/10.7764/psykhe.2022.49413</a></li>
+          <li>Prime, H., Andrews, K., Markwell, A., Gonzalez, A., Janus, M., Tricco, A. C., Bennett, T., &amp; Atkinson, L. (2023). Positive parenting and early childhood cognition: A systematic review and meta-analysis of randomized controlled trials. <em>Clinical Child and Family Psychology Review</em>, 26(2), 362–400. <a href="https://doi.org/10.1007/s10567-022-00423-2" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s10567-022-00423-2</a></li>
+          <li>Ramos, P., Vázquez, N., Pasarín, M. I., &amp; Artazcoz, L. (2016). Evaluación de un programa piloto promotor de habilidades parentales desde una perspectiva de salud pública. <em>Gaceta Sanitaria</em>, 30(1), 37–42. <a href="https://doi.org/10.1016/j.gaceta.2015.08.008" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.gaceta.2015.08.008</a></li>
+          <li>Ribas, L. H., Montezano, B. B., Nieves, M., Kampmann, L. B., &amp; Jansen, K. (2024). The role of parental stress on emotional and behavioral problems in offspring: A systematic review with meta-analysis. <em>Jornal de Pediatria</em>, 100(6), 565–585. <a href="https://doi.org/10.1016/j.jped.2024.02.003" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.jped.2024.02.003</a></li>
+          <li>Rusu, P. P., Candel, O.-S., Bogdan, I., Ilciuc, C., Ursu, A., &amp; Podina, I. R. (2025). Parental stress and well-being: A meta-analysis. <em>Clinical Child and Family Psychology Review</em>, 28, 255–274. <a href="https://doi.org/10.1007/s10567-025-00515-9" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s10567-025-00515-9</a></li>
+        </ol>
+      </details>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
