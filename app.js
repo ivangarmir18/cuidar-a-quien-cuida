@@ -555,6 +555,17 @@
     });
   });
 
+  // Copiar enlace actual de la página (funciona con cualquier dominio: Vercel, etc.)
+  document.getElementById("btn-copy-page")?.addEventListener("click", async () => {
+    const url = window.location.origin + window.location.pathname;
+    try {
+      await navigator.clipboard.writeText(url);
+      showToast(`${t("toastCopied")}: ${url}`);
+    } catch {
+      showToast(url);
+    }
+  });
+
   // Imprimir
   document.getElementById("btn-print")?.addEventListener("click", () => window.print());
 
