@@ -152,7 +152,7 @@
       qrCopy: "Copiar enlace",
 
       footerCourse: "Trabajo académico de Trabajo Social con Menores (Gr.G-XAPOYO, 33546), Universitat de València · Curso 2026–2027.",
-      footerAuthors: "<strong>Autoría del proyecto:</strong> Rubén Cabello de Alba Miranda · <strong>Diseño y desarrollo web:</strong> Iván García Miranda.",
+      footerAuthors: "<strong>Autoría:</strong> Rubén Cabello de Alba Miranda · Facultad de Ciencias Sociales, Universitat de València.",
       footerA11y: "Diseñada con criterios de lectura clara, alto contraste opcional, navegación por teclado y contacto escrito accesible para personas sordas.",
       footerSources: "Fuentes y referencias bibliográficas (APA 7.ª ed.)",
       toastCopied: "Copiado al portapapeles",
@@ -308,7 +308,7 @@
       qrCopy: "Copy link",
 
       footerCourse: "Academic project for Social Work with Minors (Gr.G-XAPOYO, 33546), Universitat de València · 2026–2027.",
-      footerAuthors: "<strong>Project author:</strong> Rubén Cabello de Alba Miranda · <strong>Web design &amp; development:</strong> Iván García Miranda.",
+      footerAuthors: "<strong>Author:</strong> Rubén Cabello de Alba Miranda · Faculty of Social Sciences, Universitat de València.",
       footerA11y: "Built with clear typography, optional high contrast, keyboard navigation, and written contact options accessible for deaf users.",
       footerSources: "Sources & academic references (APA 7th ed.)",
       toastCopied: "Copied to clipboard",
