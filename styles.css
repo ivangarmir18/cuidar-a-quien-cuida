@@ -4,22 +4,22 @@
    ========================================================================== */
 
 :root {
-  --crema: #FFF8EC;
-  --crema-suave: #FFFDF8;
+  --crema: #F7ECDA;
+  --crema-suave: #FBF4E7;
   --petroleo: #2F5D6B;
   --petroleo-oscuro: #1F3F4A;
   --tinta: #1F3F4A;
   --tinta-suave: #3A5560;
   --agua: #8CC5B0;
-  --agua-suave: #E3F3ED;
+  --agua-suave: #DFEFE9;
   --amarillo: #F6D98B;
-  --amarillo-suave: #FDF4D7;
+  --amarillo-suave: #FBF0CF;
   --coral: #F28C6F;
-  --coral-suave: #FDEAE4;
+  --coral-suave: #FCE5DD;
   --gris: #4A4A4A;
-  --borde: rgba(31, 63, 74, 0.14);
-  --sombra: 0 8px 24px rgba(31, 63, 74, 0.08);
-  --sombra-hover: 0 12px 30px rgba(31, 63, 74, 0.14);
+  --borde: rgba(31, 63, 74, 0.16);
+  --sombra: 0 8px 24px rgba(31, 63, 74, 0.09);
+  --sombra-hover: 0 12px 30px rgba(31, 63, 74, 0.15);
   --radio: 0.95rem;
   --radio-sm: 0.55rem;
   --font-scale: 1;
@@ -237,10 +237,14 @@ header.menu {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 248, 236, 0.95);
+  background: rgba(247, 236, 218, 0.95);
   backdrop-filter: blur(10px);
   border-bottom: 2px solid var(--borde);
   font-size: 15px;
+}
+
+html[data-contrast="high"] header.menu {
+  background: #FFFFFF;
 }
 
 header.menu nav {
@@ -395,11 +399,21 @@ p {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--petroleo);
-  background: rgba(47, 93, 107, 0.1);
-  padding: 0.3rem 0.75rem;
+  color: var(--petroleo-oscuro);
+  background: rgba(47, 93, 107, 0.12);
+  padding: 0.32rem 0.8rem;
   border-radius: 999px;
   margin-bottom: 0.9rem;
+}
+
+.bloque .eyebrow {
+  background: rgba(251, 244, 231, 0.78);
+  border: 1px solid rgba(31, 63, 74, 0.16);
+}
+
+html[data-contrast="high"] .bloque .eyebrow {
+  background: #FFFFFF;
+  border: 1.5px solid #000000;
 }
 
 .section-intro {
@@ -559,6 +573,13 @@ p {
 #ayuda .eyebrow {
   background: rgba(255, 248, 236, 0.16);
   color: var(--amarillo);
+  border-color: rgba(255, 248, 236, 0.25);
+}
+
+html[data-contrast="high"] #ayuda .eyebrow {
+  background: #000000;
+  color: #FFE082;
+  border-color: #FFE082;
 }
 
 #ayuda .section-intro {
@@ -604,13 +625,19 @@ p {
 .card-icon--coral { background: var(--coral-suave); color: var(--petroleo-oscuro); }
 .card-icon--petroleo { background: var(--petroleo); color: var(--crema); }
 
-/* Narrativa en Sobrecarga */
+/* Narrativa en Sobrecarga (alineada al 100% con las 3 tarjetas de abajo) */
 .story-box {
-  background: rgba(255, 253, 248, 0.82);
+  background: var(--crema-suave);
   border-radius: var(--radio);
-  padding: 1.4rem 1.7rem;
+  padding: 1.5rem 1.8rem;
+  border: 1.5px solid var(--borde);
   border-left: 6px solid var(--petroleo);
-  max-width: 58rem;
+  box-shadow: var(--sombra);
+  width: 100%;
+}
+
+.story-box p {
+  max-width: 95ch;
 }
 
 .story-box p:last-child {
@@ -736,7 +763,7 @@ p {
 /* Cuidarte */
 .cuidarte-banner {
   margin-top: 1.5rem;
-  background: rgba(255, 253, 248, 0.92);
+  background: var(--crema-suave);
   border-radius: var(--radio);
   padding: 1.15rem 1.5rem;
   display: flex;
@@ -745,6 +772,7 @@ p {
   justify-content: space-between;
   gap: 1rem;
   border: 1.5px solid var(--borde);
+  box-shadow: var(--sombra);
 }
 
 .cuidarte-banner p {
