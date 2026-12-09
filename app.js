@@ -155,7 +155,9 @@
       footerAuthors: "<strong>Autoría del proyecto:</strong> Rubén Cabello de Alba Miranda · <strong>Diseño y desarrollo web:</strong> Iván García Miranda.",
       footerA11y: "Diseñada con criterios de lectura clara, alto contraste opcional, navegación por teclado y contacto escrito accesible para personas sordas.",
       footerSources: "Fuentes y referencias bibliográficas (APA 7.ª ed.)",
-      toastCopied: "Copiado al portapapeles"
+      toastCopied: "Copiado al portapapeles",
+      easyReadBanner: "Modo Lectura fácil activado: textos simplificados, una sola columna y menos elementos visuales.",
+      easyReadExit: "Salir de Lectura fácil"
     },
 
     en: {
@@ -309,17 +311,64 @@
       footerAuthors: "<strong>Project author:</strong> Rubén Cabello de Alba Miranda · <strong>Web design &amp; development:</strong> Iván García Miranda.",
       footerA11y: "Built with clear typography, optional high contrast, keyboard navigation, and written contact options accessible for deaf users.",
       footerSources: "Sources & academic references (APA 7th ed.)",
-      toastCopied: "Copied to clipboard"
+      toastCopied: "Copied to clipboard",
+      easyReadBanner: "Easy Read mode enabled: shorter sentences, single-column layout, and fewer visual distractions.",
+      easyReadExit: "Exit Easy Read"
+    }
+  };
+
+  // Textos simplificados cuando se activa el modo Lectura fácil (ES / EN)
+  const EASY_READ_OVERRIDES = {
+    es: {
+      heroLead: "Guía corta y fácil para madres, padres y personas que cuidan a niños de 3 a 12 años.",
+      s1P1: "A veces falta tiempo, dinero o ayuda. Eso cansa mucho.",
+      s1P2: "Estar cansado no te hace mal padre ni mala madre. Es sobrecarga.",
+      s1P3: "No hace falta ser perfecto. Ya haces mucho.",
+      s2Intro: "3 ideas cortas para momentos difíciles:",
+      s2P1Text: "Para un momento y respira hondo antes de contestar.",
+      s2P2Text: "Pregunta «¿qué te ha pasado?» y escucha hasta el final.",
+      s2P3Text: "Explica la norma con calma. Nunca uses gritos ni golpes.",
+      s3Intro: "Para cuidar bien, primero tienes que cuidarte tú.",
+      s4Intro: "Sitios de ayuda en València. Todos tienen correo o WhatsApp para escribir sin llamar:",
+      r1Desc: "Cursos gratis del Ayuntamiento de València para familias con hijos en colegio o instituto. 6 a 8 sesiones presenciales.",
+      r2Desc: "Servicios Sociales de tu barrio en València. Te orientan sobre ayudas económicas y apoyo familiar.",
+      r3Desc: "Talleres y acompañamiento familiar en València sobre crianza positiva y resolución de conflictos.",
+      r4Desc: "Contacto directo de la campaña por WhatsApp, SMS o teléfono para resolver dudas.",
+      r5Desc: "Tu centro de salud puede ayudarte con pediatría, descanso y apoyo familiar.",
+      r6Desc: "El colegio y la asociación de familias (AFA) también pueden orientarte."
+    },
+    en: {
+      heroLead: "Short, simple guide for parents and caregivers of children aged 3 to 12.",
+      s1P1: "Sometimes there is not enough time, money, or help. That is exhausting.",
+      s1P2: "Feeling overwhelmed does not make you a bad parent. It is overload.",
+      s1P3: "You do not need to be perfect. You already do a lot.",
+      s2Intro: "3 short ideas for hard moments:",
+      s2P1Text: "Stop for a moment and take a slow breath before answering.",
+      s2P2Text: "Ask \"What happened?\" and listen until they finish.",
+      s2P3Text: "Explain the rule calmly. Never shout or hit.",
+      s3Intro: "To care for your children, you also need to care for yourself.",
+      s4Intro: "Support services in València. All offer email or WhatsApp so you do not need to call:",
+      r1Desc: "Free courses from València City Council for parents. 6 to 8 in-person sessions.",
+      r2Desc: "Your local Social Services center in València. Help with benefits and family support.",
+      r3Desc: "Family workshops and support in València on positive parenting.",
+      r4Desc: "Direct campaign contact by WhatsApp, SMS, or phone.",
+      r5Desc: "Your public health center can help with child care and family support.",
+      r6Desc: "Your school counselor and family association (AFA) can also help."
     }
   };
 
   const FONT_SCALES = ["sm", "md", "lg", "xl"];
+  const FONT_LABELS = ["90%", "100%", "114%", "128%"];
   const root = document.documentElement;
   let currentLang = localStorage.getItem("cqc_lang") || "es";
   let currentScaleIdx = Math.max(0, FONT_SCALES.indexOf(localStorage.getItem("cqc_scale") || "md"));
+  let easyReadOn = localStorage.getItem("cqc_easy") === "true";
   let toastTimer = null;
 
   function t(key) {
+    if (easyReadOn && EASY_READ_OVERRIDES[currentLang] && EASY_READ_OVERRIDES[currentLang][key]) {
+      return EASY_READ_OVERRIDES[currentLang][key];
+    }
     return (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang][key]) || TRANSLATIONS.es[key] || "";
   }
 
@@ -370,15 +419,16 @@
 
   // Lectura fácil
   const btnEasyRead = document.getElementById("btn-easy-read");
-  const savedEasy = localStorage.getItem("cqc_easy") === "true";
-  root.setAttribute("data-easy-read", String(savedEasy));
-  btnEasyRead?.setAttribute("aria-pressed", String(savedEasy));
-  btnEasyRead?.addEventListener("click", () => {
-    const next = root.getAttribute("data-easy-read") !== "true";
-    root.setAttribute("data-easy-read", String(next));
-    btnEasyRead.setAttribute("aria-pressed", String(next));
-    localStorage.setItem("cqc_easy", String(next));
-  });
+  const btnEasyReadExit = document.getElementById("btn-easy-read-exit");
+  function setEasyRead(enabled) {
+    easyReadOn = Boolean(enabled);
+    root.setAttribute("data-easy-read", String(easyReadOn));
+    btnEasyRead?.setAttribute("aria-pressed", String(easyReadOn));
+    localStorage.setItem("cqc_easy", String(easyReadOn));
+    applyLanguage(currentLang);
+  }
+  btnEasyRead?.addEventListener("click", () => setEasyRead(!easyReadOn));
+  btnEasyReadExit?.addEventListener("click", () => setEasyRead(false));
 
   // Alto contraste
   const btnContrast = document.getElementById("btn-contrast");
@@ -392,16 +442,22 @@
     localStorage.setItem("cqc_contrast", next ? "high" : "normal");
   });
 
-  // Tamaño de fuente
+  // Tamaño de fuente (sin mover la barra de herramientas)
+  const btnFontDec = document.getElementById("btn-font-dec");
+  const btnFontInc = document.getElementById("btn-font-inc");
+  const fontIndicator = document.getElementById("font-indicator");
   function applyScale(idx) {
     currentScaleIdx = Math.max(0, Math.min(FONT_SCALES.length - 1, idx));
     const scale = FONT_SCALES[currentScaleIdx];
     root.setAttribute("data-font-scale", scale);
     localStorage.setItem("cqc_scale", scale);
+    if (fontIndicator) fontIndicator.textContent = FONT_LABELS[currentScaleIdx];
+    if (btnFontDec) btnFontDec.disabled = currentScaleIdx === 0;
+    if (btnFontInc) btnFontInc.disabled = currentScaleIdx === FONT_SCALES.length - 1;
   }
   applyScale(currentScaleIdx);
-  document.getElementById("btn-font-dec")?.addEventListener("click", () => applyScale(currentScaleIdx - 1));
-  document.getElementById("btn-font-inc")?.addEventListener("click", () => applyScale(currentScaleIdx + 1));
+  btnFontDec?.addEventListener("click", () => applyScale(currentScaleIdx - 1));
+  btnFontInc?.addEventListener("click", () => applyScale(currentScaleIdx + 1));
 
   // Menú móvil
   const menuToggle = document.getElementById("menu-toggle");
@@ -502,6 +558,6 @@
   // Imprimir
   document.getElementById("btn-print")?.addEventListener("click", () => window.print());
 
-  // Inicializar idioma
-  applyLanguage(currentLang);
+  // Inicializar idioma y lectura fácil
+  setEasyRead(easyReadOn);
 })();

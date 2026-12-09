@@ -43,8 +43,11 @@
           Alto contraste
         </button>
 
-        <button type="button" class="a11y-btn" id="btn-font-dec" aria-label="Reducir tamaño de texto" data-i18n-aria="fontDecAria">A−</button>
-        <button type="button" class="a11y-btn" id="btn-font-inc" aria-label="Aumentar tamaño de texto" data-i18n-aria="fontIncAria">A+</button>
+        <div class="font-group" role="group" aria-label="Tamaño de texto">
+          <button type="button" class="a11y-btn" id="btn-font-dec" aria-label="Reducir tamaño de texto" data-i18n-aria="fontDecAria">A−</button>
+          <span class="font-indicator" id="font-indicator" aria-live="polite">100%</span>
+          <button type="button" class="a11y-btn" id="btn-font-inc" aria-label="Aumentar tamaño de texto" data-i18n-aria="fontIncAria">A+</button>
+        </div>
       </div>
     </div>
   </div>
@@ -76,6 +79,14 @@
   </header>
 
   <main id="contenido-principal">
+    <!-- Aviso visible solo cuando Lectura fácil está activa -->
+    <div class="easy-read-banner" role="status" aria-live="polite">
+      <div class="contenedor">
+        <p data-i18n="easyReadBanner">Modo Lectura fácil activado: textos simplificados, una sola columna y menos elementos visuales.</p>
+        <button type="button" class="a11y-btn is-active" id="btn-easy-read-exit" data-i18n="easyReadExit">Salir de Lectura fácil</button>
+      </div>
+    </div>
+
     <!-- Portada -->
     <section id="inicio" class="portada">
       <div class="contenedor hero-grid">
